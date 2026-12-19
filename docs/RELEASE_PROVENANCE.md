@@ -4,6 +4,7 @@
 - Latest listed release: **1.1** (`TXvEUW4W`)
 - Published: 2026-11-01
 - Minecraft Java versions: 1.20–1.21.x and 26.1–26.3 (see Modrinth for the complete list)
+- Resource-pack metadata range: formats 8–104 (Minecraft Java 1.18–26.4). This is a declared metadata range, not a claim that every version was separately tested.
 - Original filename: `Netherite Ores 26.3.zip`
 - Repository path: `releases/1.1/Netherite Ores 26.3.zip`
 - Size: 21,184 bytes
