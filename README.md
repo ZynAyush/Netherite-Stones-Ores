@@ -1,5 +1,12 @@
 # Netherite Stones & Ores
 
+<p align="center">
+  <a href="https://modrinth.com/resourcepack/netherite-stones-ores"><img src="https://img.shields.io/modrinth/dt/netherite-stones-ores?logo=modrinth&label=downloads&color=1bd96a" alt="Modrinth downloads"></a>
+  <a href="https://modrinth.com/resourcepack/netherite-stones-ores"><img src="https://img.shields.io/modrinth/game-versions/netherite-stones-ores?label=Minecraft&color=green" alt="Supported Minecraft versions"></a>
+  <a href="https://github.com/ZynAyush/Netherite-Stones-Ores/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-All%20Rights%20Reserved-red" alt="All Rights Reserved"></a>
+</p>
+
+
 A Minecraft Java resource pack that replaces stone and ore textures with Netherite Block textures for a uniform visual appearance.
 
 ## Repository layout
