@@ -6,15 +6,15 @@
 </p>
 
 <p align="center">
-  <a href="https://modrinth.com/resourcepack/netherite-ores"><img src="https://img.shields.io/modrinth/dt/netherite-ores?logo=modrinth&label=downloads&color=1bd96a" alt="Modrinth downloads"></a>
+  <a href="https://modrinth.com/mod/netherite-stones-ores"><img src="https://img.shields.io/modrinth/dt/netherite-stones-ores?logo=modrinth&label=downloads&color=1bd96a" alt="Modrinth downloads"></a>
   <img src="https://img.shields.io/badge/type-Resource%20pack-8A9A5B" alt="Resource pack">
   <img src="https://img.shields.io/badge/release-1.1-blue" alt="Release 1.1">
   <img src="https://img.shields.io/badge/license-ARR-red" alt="All Rights Reserved">
 </p>
 
 <p align="center">
-  <a href="https://modrinth.com/resourcepack/netherite-ores"><strong>Download on Modrinth</strong></a> ·
-  <a href="https://zynayush.github.io/docs/netherite-ores/">Project guide</a> ·
+  <a href="https://modrinth.com/mod/netherite-stones-ores"><strong>Download on Modrinth</strong></a> ·
+  <a href="https://zynayush.github.io/docs/netherite-stones-ores/">Project guide</a> ·
   <a href="docs/RELEASE_PROVENANCE.md">Release provenance</a>
 </p>
 
@@ -32,7 +32,7 @@ Netherite Stones & Ores replaces supported stone and ore textures with Netherite
 
 ## Installation
 
-1. Download the ZIP from [Modrinth](https://modrinth.com/resourcepack/netherite-ores).
+1. Download the ZIP from [Modrinth](https://modrinth.com/mod/netherite-stones-ores).
 2. Open Minecraft's Resource Packs menu.
 3. Select **Open Pack Folder**.
 4. Move the downloaded ZIP into the resource-pack folder.
