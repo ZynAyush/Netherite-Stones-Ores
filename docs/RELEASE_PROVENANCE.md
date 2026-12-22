@@ -1,6 +1,6 @@
 # Modrinth release provenance
 
-- Project: [Netherite Stones & Ores](https://modrinth.com/resourcepack/netherite-stones-ores) (`BaTJVnz4`)
+- Project: [Netherite Stones & Ores](https://modrinth.com/mod/netherite-stones-ores) (`BaTJVnz4`)
 - Latest listed release: **1.1** (`TXvEUW4W`)
 - Published: 2026-11-01
 - Minecraft Java versions: 1.20–1.21.x and 26.1–26.3 (see Modrinth for the complete list)
