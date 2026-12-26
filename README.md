@@ -9,7 +9,7 @@
   <a href="https://modrinth.com/mod/netherite-stones-ores"><img src="https://img.shields.io/modrinth/dt/netherite-stones-ores?logo=modrinth&label=downloads&color=1bd96a" alt="Modrinth downloads"></a>
   <img src="https://img.shields.io/badge/type-Resource%20pack-8A9A5B" alt="Resource pack">
   <img src="https://img.shields.io/badge/release-1.1-blue" alt="Release 1.1">
-  <img src="https://img.shields.io/badge/license-MIT-yellow" alt="MIT License">
+  <img src="https://img.shields.io/badge/license-ARR-red" alt="All Rights Reserved">
 </p>
 
 <p align="center">
@@ -48,4 +48,4 @@ Netherite Stones & Ores replaces supported stone and ore textures with Netherite
 
 ## License
 
-**MIT License.** Copyright (c) 2026 ZynAyush. See [LICENSE](LICENSE) for the full license text.
+**ARR — All Rights Reserved.**
